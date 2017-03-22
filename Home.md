@@ -7,7 +7,6 @@
     + [How to join Waffle?](#how-to-join-waffle)
     + [What is Waffle?](#what-is-waffle)
       - [Prerequisites](#prerequisites)
-* [GUI](#gui)
 # How to start contributing
 ## Gitter
 ### How to join Gitter?
