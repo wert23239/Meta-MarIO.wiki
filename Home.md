@@ -1,4 +1,4 @@
-#Table of Contents
+# Table of Contents
 * [How to start contributing](#how-to-start-contributing)
   * [Gitter](#gitter)
     + [How to join Gitter?](#how-to-join-gitter)
@@ -7,7 +7,7 @@
     + [How to join Waffle?](#how-to-join-waffle)
     + [What is Waffle?](#what-is-waffle)
       - [Prerequisites](#prerequisites)
-* [How to start contributing](#how-to-start-contributing)
+* [GUI](#gui)
 # How to start contributing
 ## Gitter
 ### How to join Gitter?
