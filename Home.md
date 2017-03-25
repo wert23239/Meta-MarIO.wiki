@@ -6,7 +6,14 @@
   * [Waffle](#waffle)
     + [How to join Waffle?](#how-to-join-waffle)
     + [What is Waffle?](#what-is-waffle)
-      - [Prerequisites](#prerequisites)
+    + [Using Waffle for the first time](#using-waffle-for-the-first-time)
+* [Navigating the GUI](#navigating-the-gui)
+  * [Variables](#variables)Species  
+    + [Species](#species)
+    + [Genome](#genome)
+    + [Score](#score)
+    + [Novelty](#novelty)
+    + [Timeout](#timeout)
 # How to start contributing
 ## Gitter
 ### How to join Gitter?
